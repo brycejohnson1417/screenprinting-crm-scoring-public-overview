@@ -36,15 +36,22 @@ Do not publish:
 - Screenshots with real customer data.
 - Exact proprietary scoring weights if they are a business advantage.
 
-## Public Materials To Add
+## Public Materials
 
-- Synthetic sample CSV.
-- Scoring formula explanation with fake numbers.
-- Dashboard screenshots using placeholder customers.
-- Architecture diagram showing ingest, normalize, score, display.
-- Notes on failure modes: duplicate accounts, stale imports, malformed orders, API rate limits, and over-weighted revenue.
+- [Architecture diagram](docs/ARCHITECTURE.md)
+- [Synthetic sample CSV](data/synthetic_accounts.csv)
+- [Scoring formula explanation with fake numbers](docs/SCORING_MODEL.md)
+- [Dashboard screenshots using placeholder customers](docs/SYNTHETIC_DASHBOARD.md)
+- [Failure modes and mitigations](docs/FAILURE_MODES.md)
+
+## Synthetic Visuals
+
+These examples use fake accounts, fake order IDs, fake contacts, and placeholder revenue.
+
+![Synthetic scoring dashboard](assets/synthetic-scoring-dashboard.svg)
+
+![Scoring flow](assets/scoring-flow.svg)
 
 ## Suggested Public Copy
 
 > A redacted technical overview of an account-scoring workflow for print operations teams, focused on turning customer/order data into clear follow-up priorities.
-

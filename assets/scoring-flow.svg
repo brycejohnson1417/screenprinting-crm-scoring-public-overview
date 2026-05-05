@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Scoring flow</title>
+  <desc id="desc">A synthetic scoring pipeline.</desc>
+  <rect width="1200" height="420" fill="#f8fafc"/>
+  <g font-family="Inter, Arial, sans-serif">
+    <rect x="70" y="135" width="170" height="100" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="105" y="190" font-size="18" fill="#111827">Import</text>
+    <rect x="300" y="135" width="170" height="100" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="326" y="190" font-size="18" fill="#111827">Normalize</text>
+    <rect x="530" y="135" width="170" height="100" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="579" y="190" font-size="18" fill="#111827">Score</text>
+    <rect x="760" y="135" width="170" height="100" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="804" y="190" font-size="18" fill="#111827">Bucket</text>
+    <rect x="990" y="135" width="170" height="100" rx="14" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="1028" y="190" font-size="18" fill="#111827">Review</text>
+  </g>
+  <path d="M240 185 L300 185 M470 185 L530 185 M700 185 L760 185 M930 185 L990 185" stroke="#334155" stroke-width="4"/>
+</svg>

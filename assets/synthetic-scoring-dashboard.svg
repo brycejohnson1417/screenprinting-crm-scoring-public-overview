@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic scoring dashboard</title>
+  <desc id="desc">A fake CRM scoring dashboard.</desc>
+  <rect width="1200" height="720" fill="#f7f7f3"/>
+  <rect x="60" y="55" width="1080" height="610" rx="20" fill="#ffffff" stroke="#d8d6cc"/>
+  <text x="100" y="115" fill="#151515" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="800">Account Priority</text>
+  <text x="100" y="148" fill="#6b7280" font-family="Inter, Arial, sans-serif" font-size="16">Synthetic screenprinting CRM data</text>
+  <rect x="100" y="190" width="300" height="115" rx="14" fill="#ecfdf5"/>
+  <text x="130" y="232" fill="#065f46" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">High priority</text>
+  <text x="130" y="275" fill="#064e3b" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">3</text>
+  <rect x="450" y="190" width="300" height="115" rx="14" fill="#eff6ff"/>
+  <text x="480" y="232" fill="#1d4ed8" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Watchlist</text>
+  <text x="480" y="275" fill="#1e3a8a" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">8</text>
+  <rect x="800" y="190" width="300" height="115" rx="14" fill="#fff7ed"/>
+  <text x="830" y="232" fill="#9a3412" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700">Reactivation</text>
+  <text x="830" y="275" fill="#7c2d12" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="800">5</text>
+  <rect x="100" y="355" width="1000" height="235" rx="14" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="130" y="405" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700">Top accounts</text>
+  <text x="130" y="460" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="18">Campus Club Supply</text>
+  <text x="500" y="460" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="18">Score 84</text>
+  <text x="700" y="460" fill="#16a34a" font-family="Inter, Arial, sans-serif" font-size="18">High priority</text>
+  <line x1="130" y1="488" x2="1060" y2="488" stroke="#e5e7eb"/>
+  <text x="130" y="530" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="18">North Ridge Athletics</text>
+  <text x="500" y="530" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="18">Score 72</text>
+  <text x="700" y="530" fill="#2563eb" font-family="Inter, Arial, sans-serif" font-size="18">Watchlist</text>
+</svg>

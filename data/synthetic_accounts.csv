@@ -1,0 +1,6 @@
+account_name,last_order_date,orders_90d,total_value_90d,response_score,data_quality_score,bucket
+Campus Club Supply,2026-04-18,7,12450,70,95,High priority
+North Ridge Athletics,2026-03-22,5,9800,58,88,Watchlist
+Harbor Alumni Group,2026-01-30,2,4200,80,91,Reactivation
+Summit Greek Council,2026-04-02,4,6100,64,82,Watchlist
+Lakeside Events Board,2025-12-14,1,1800,52,74,Reactivation
